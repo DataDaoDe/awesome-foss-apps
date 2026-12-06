@@ -138,6 +138,13 @@ This list is for developers who are looking for non-trivial quality applications
 
 > Daytona is a radically simple open source development environment manager. It automates the entire process of setting up development environments; provisioning the instance, interpreting and applying the configuration, setting up prebuilds, establishing a secure VPN connection, securely connecting your local or a Web IDE, and assigning a fully qualified domain name to the development environment for easy sharing and collaboration.
 
+### [Lidless](https://github.com/Yang-YTY123/screen-off-keep-awake)
+
+* C#, .NET 10, Avalonia
+* MIT License
+
+> Lidless really powers off a laptop's internal panel (backlight off, not brightness 0) while the machine keeps running at full speed, so long overnight jobs are not interrupted; any key wakes it and the session is never locked.
+
 ### Mobile Apps
 ----
 
