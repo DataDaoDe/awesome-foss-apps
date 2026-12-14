@@ -141,7 +141,12 @@ This list is for developers who are looking for non-trivial quality applications
 ### Mobile Apps
 ----
 
-*still searching*
+### [yoio](https://github.com/bitchballout/yoio-bot)
+
+* java, android
+* MIT License
+
+> yoio is a Brazilian rule-based chatbot for Android with no AI and no LLM: rules classify each phrase (research, converse, or learn an unknown word from Wiktionary), a Markov chain mounts the reply text, and a Scratch-like block board fits word classes together. It ships a 261,956-word Portuguese dictionary and 546 regional dialect expressions inside the app, speaks and researches in 12 languages, and is covered by an engine test suite with 171 checks. Website: https://yoio.is-a.software
 
 ### Games
 ----
