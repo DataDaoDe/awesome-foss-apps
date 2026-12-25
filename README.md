@@ -141,7 +141,12 @@ This list is for developers who are looking for non-trivial quality applications
 ### Mobile Apps
 ----
 
-*still searching*
+### [Annapurna](https://github.com/ShashankS1011/Annapurna)
+
+* Java, Android, Room SQLite, Material 3
+* MIT License
+
+> Annapurna is an offline-first, zero-tracker native Android family cookbook, 7-day meal planner, pantry-aware grocery list, and hands-free cooking assistant.
 
 ### Games
 ----
