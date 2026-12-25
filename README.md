@@ -138,6 +138,13 @@ This list is for developers who are looking for non-trivial quality applications
 
 > Daytona is a radically simple open source development environment manager. It automates the entire process of setting up development environments; provisioning the instance, interpreting and applying the configuration, setting up prebuilds, establishing a secure VPN connection, securely connecting your local or a Web IDE, and assigning a fully qualified domain name to the development environment for easy sharing and collaboration.
 
+### [BarqBeam](https://github.com/qendral/barqbeam-releases)
+
+* rust, tauri, react, typescript
+* MIT License
+
+> BarqBeam is a free, open-source Windows 10/11 (x64) download manager featuring 1–32 adaptive HTTP Range segments with work-stealing and direct-to-disk writes. Its pure-Rust media engine handles MP4, WebM, and TS muxing for YouTube (including SRT/VTT subtitles), HLS (AES-128), DASH, Vimeo, SoundCloud, MediaFire, Pixeldrain, and GoFile without FFmpeg or yt-dlp. It ships in a 5.5 MB per-user installer with a bundled MV3 browser extension, SHA-256/MD5 verification, minisign-verified in-app updates, and a native Win32 progress window (~7 MB active download RAM when the main window is closed to tray).
+
 ### Mobile Apps
 ----
 
