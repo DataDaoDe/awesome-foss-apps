@@ -113,6 +113,13 @@ This list is for developers who are looking for non-trivial quality applications
 
 > Healthchecks is a cron job monitoring service. It listens for HTTP requests and email messages ("pings") from your cron jobs and scheduled tasks ("checks"). When a ping does not arrive on time, Healthchecks sends out alerts.
 
+### [obop](https://github.com/SpaceCorps/obop)
+
+* rust, react, postgresql, sqlite
+* GNU Affero General Public License v3.0 only
+
+> obop is a self-hosted ERP that connects CRM, sales and invoicing. Developers can trace how a quotation becomes a confirmed order, how its line items populate a draft invoice and how the server checks approval before an AI agent can post it.
+
 ## Desktop Apps
 ----
 
